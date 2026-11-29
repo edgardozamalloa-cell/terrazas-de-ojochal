@@ -75,6 +75,11 @@ header.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px so
 .nav ul a:hover{color:var(--accent)}
 .menu-btn{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink)}
 
+.hero{position:relative;height:clamp(340px,72vh,720px);background:#2b3a31 url(images/01-house-exterior.jpg) center 35%/cover no-repeat;display:flex;align-items:flex-end;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:40px}
+.hero .name{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.6rem,7vw,5rem);font-weight:600;line-height:1;margin:0}
+.hero .sub{margin:8px 0 0;font-size:1.05rem;opacity:.95}
 .top{padding:48px 0 28px;text-align:center}
 .top p{font-size:1.1rem;color:var(--muted);margin:0}
 
@@ -146,6 +151,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 }
 @media (max-width:520px){
   .wrap{padding:0 16px}
+  .hero{height:56vh}
   .photos{grid-template-columns:1fr 1fr;grid-template-rows:200px 110px}
   .photos button:first-child{grid-column:1/-1;grid-row:auto}
   .photos button:nth-child(n+4){display:none}
@@ -158,7 +164,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">Terrazas de Ojochal</a>
+    <a class="brand" href="#">Terrazas de Ojochal</a>
     <ul id="menu">
       <li><a href="#stay">Stay</a></li>
       <li><a href="#photos">Photos</a></li>
@@ -169,6 +175,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">&#9776;</button>
   </div>
 </header>
+
+<div class="hero" role="img" aria-label="Terrazas de Ojochal from the garden">
+  <div class="wrap">
+    <p class="name">Terrazas de Ojochal</p>
+    <p class="sub">Ojochal, Costa Rica</p>
+  </div>
+</div>
 
 <div class="top" id="top">
   <div class="wrap">
@@ -298,7 +311,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   </div>
 </section>
 
-<div class="wrap" style="padding-bottom:40px"><img class="wide" src="images/01-house-exterior.jpg" alt="Terrazas de Ojochal from the garden"></div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
   <button class="lb-btn lb-close" aria-label="Close" onclick="closeLb()">&times;</button>
