@@ -16,7 +16,7 @@ A one-page static site (index.html + images/). No build step. Works on GitHub Pa
 ## Move to a .com later
 1. Buy the domain (e.g. terrazasdeojochal.com, about $12/year at Cloudflare, Porkbun or Namecheap).
 2. In GitHub Settings > Pages > Custom domain, type the domain. Add the DNS records GitHub shows (four A records + a `www` CNAME). Tick "Enforce HTTPS".
-3. The canonical URL and structured data in index.html already point to terrazasdeojochal.com; change them if you pick another name.
+3. Change the canonical URL and the image URL in the structured data in index.html to the new domain.
 
 ## Getting on Google
 - **Google Business Profile** (free): create it as a vacation rental at the house's location, link this website. This is what puts you on Google Maps.
