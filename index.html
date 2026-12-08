@@ -116,7 +116,7 @@ header.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px so
 .rates th{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
 .two ul{padding-left:18px;color:var(--muted)}
-.wide{width:100%;height:clamp(260px,45vw,520px);object-fit:cover;border-radius:14px}
+.wide{display:block;background:#000;width:100%;height:clamp(260px,45vw,520px);object-fit:cover;border-radius:14px}
 .hosts{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
 .hosts .ph{width:120px;height:120px;border-radius:50%;background:var(--soft) center/cover;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;color:var(--accent);text-align:center}
 .contact{text-align:center}
@@ -224,6 +224,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <div class="wrap">
     <h2>Photos</h2>
     <div class="gallery-all" id="galleryGrid"></div>
+    <h3 style="margin-top:36px">Video tour</h3>
+    <video class="wide" controls muted playsinline preload="metadata" poster="video/terrazas-tour-poster.jpg">
+      <source src="video/terrazas-tour.mp4" type="video/mp4">
+    </video>
   </div>
 </section>
 
@@ -343,7 +347,12 @@ const PHOTOS = [
   {src:"https://a0.muscache.com/im/pictures/hosting/Hosting-1749964070887171908/original/a81133fc-6639-4821-8ce2-61812632cac6.jpeg?im_w=1200", cap:"Dining area"},
   {src:"https://a0.muscache.com/im/pictures/hosting/Hosting-1749964070887171908/original/e040914e-6bb6-4f82-8b6b-f8bcf2c1c6f6.jpeg?im_w=1200", cap:"Bedroom 1 · king", room:"Bedroom 1", bed:"King bed · en-suite bath with double sinks and tub"},
   {src:"https://a0.muscache.com/im/pictures/hosting/Hosting-1749964070887171908/original/1f1d8188-5cd0-4441-8058-59e3fcf8c4c8.jpeg?im_w=1200", cap:"Bedroom 2 · queen", room:"Bedroom 2", bed:"Queen bed · private bath"},
-  {src:"https://a0.muscache.com/im/pictures/hosting/Hosting-1749964070887171908/original/deca86de-2133-4ad9-abc2-28d914aa5d8a.jpeg?im_w=1200", cap:"Bedroom 3 · queen", room:"Bedroom 3", bed:"Queen bed · private bath"}
+  {src:"https://a0.muscache.com/im/pictures/hosting/Hosting-1749964070887171908/original/deca86de-2133-4ad9-abc2-28d914aa5d8a.jpeg?im_w=1200", cap:"Bedroom 3 · queen", room:"Bedroom 3", bed:"Queen bed · private bath"},
+  {src:"images/09-night-drone-wide.jpg", cap:"Exterior · the house at night"},
+  {src:"images/10-night-drone-front.jpg", cap:"Exterior · night view from the front"},
+  {src:"images/11-pool-ocean-view.jpg", cap:"Pool with ocean view"},
+  {src:"images/12-pool-from-balcony.jpg", cap:"Pool from the balcony"},
+  {src:"images/13-pool-deck.jpg", cap:"Pool deck and loungers"}
 ];
 /* Typical nightly rate guide used for the rough estimate (USD). */
 function nightly(d){
